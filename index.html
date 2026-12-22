@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kreyss Valles — Cantante & Show Tributo a Enrique Iglesias</title>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+<link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta name="claude:search" content="Sitio oficial del cantante Kreyss Valles: baladas románticas propias y un show tributo a Enrique Iglesias en vivo. Los visitantes ven sus presentaciones, escuchan su música, conocen su trayectoria y lo contratan para bodas, eventos y fiestas por WhatsApp. Diseño cinematográfico oscuro de lujo, estilo web oficial de artista internacional o EPK musical." />
+<meta name="description" content="Kreyss Valles, cantante peruano de baladas románticas con música propia y un show tributo a Enrique Iglesias en vivo. Mira sus presentaciones y contrátalo para tu evento." />
+<meta name="theme-color" content="#08080D" />
+<meta property="og:title" content="Kreyss Valles — Cantante & Show Tributo a Enrique Iglesias" />
+<meta property="og:description" content="El romance hecho espectáculo. Baladas románticas y tributo a Enrique Iglesias, en vivo." />
+<meta property="og:type" content="website" />
+<!-- Imagen que aparece al compartir el enlace (WhatsApp, Facebook, Instagram, etc.).
+     Al publicar en un dominio real, cambia esta ruta por la URL ABSOLUTA, p. ej. https://tudominio.com/img/og.jpg -->
+<meta property="og:image" content="img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Kreyss Valles — Show tributo a Enrique Iglesias" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kreyss Valles — Cantante & Show Tributo a Enrique Iglesias" />
+<meta name="twitter:description" content="El romance hecho espectáculo. Baladas románticas y tributo a Enrique Iglesias, en vivo." />
+<meta name="twitter:image" content="img/og.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script>
+  // Marca para animaciones solo si el usuario no pidió movimiento reducido (evita parpadeo).
+  try{ if(!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('anim'); }catch(e){}
+</script>
+<style>
+  :root{
+    --black:#08080D;
+    --night:#10182B;
+    --night-2:#0b1120;
+    --surface:#121a2e;
+    --surface-2:#182136;
+    --gold:#D6AE72;
+    --gold-2:#ecd3a1;
+    --gold-ink:#1c1304;
+    --violet:#6945B9;
+    --violet-2:#8c6ee0;
+    --white:#F5F2ED;
+    --muted:#9aa4ba;
+    --faint:#616b82;
+    --line:rgba(214,174,114,.16);
+    --line-2:rgba(245,242,237,.10);
+    --maxw:1240px;
+    --ease:cubic-bezier(.22,.7,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  ::selection{background:var(--gold);color:var(--gold-ink)}
+  a{color:inherit;text-decoration:none}
+  img,svg,iframe{display:block;max-width:100%}
+  h1,h2,h3,h4{font-weight:500;line-height:1.08;letter-spacing:.01em}
+  .wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,5vw,52px)}
+
+  /* tipografía de marca */
+  .cinzel{font-family:'Cinzel',serif}
+  .cormorant{font-family:'Cormorant Garamond',Georgia,serif}
+  .gold{color:var(--gold)}
+
+  .eyebrow{font-family:'Cinzel',serif;font-weight:600;font-size:.82rem;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+  .script{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+
+  /* ---------- Botones ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:'Inter',sans-serif;font-weight:600;
+    font-size:.98rem;letter-spacing:.02em;padding:1rem 1.9rem;border-radius:2px;cursor:pointer;border:1px solid transparent;
+    transition:transform .4s var(--ease),background .35s,color .35s,border-color .35s,box-shadow .35s;position:relative;overflow:hidden}
+  .btn svg{width:17px;height:17px;flex-shrink:0}
+  .btn--gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:var(--gold-ink)}
+  .btn--gold:hover{transform:translateY(-2px);box-shadow:0 18px 44px -16px rgba(214,174,114,.75)}
+  .btn--ghost{background:transparent;color:var(--white);border-color:rgba(245,242,237,.28)}
+  .btn--ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+  .btn--sm{padding:.72rem 1.3rem;font-size:.9rem}
+
+  /* ---------- Header ---------- */
+  .hdr{position:fixed;inset:0 0 auto 0;z-index:90;padding:22px 0;transition:background .45s,border-color .45s,padding .45s}
+  .hdr.stuck{background:rgba(8,8,13,.78);backdrop-filter:blur(18px) saturate(140%);border-bottom:1px solid var(--line);padding:13px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1.4rem}
+  .brand{display:flex;align-items:center;gap:.7rem;font-family:'Cinzel',serif;font-weight:700;font-size:1.22rem;letter-spacing:.14em;color:var(--white);white-space:nowrap}
+  .brand .mk-img{height:34px;width:auto;flex-shrink:0;display:block;filter:drop-shadow(0 2px 10px rgba(214,174,114,.28))}
+  .ft-logo{display:block}
+  .ft-logo img{width:190px;max-width:62%;height:auto;display:block;filter:drop-shadow(0 4px 16px rgba(214,174,114,.22))}
+  @media(max-width:560px){.hdr .brand{font-size:.92rem;letter-spacing:.05em;gap:.45rem}.hdr .brand .mk-img{height:28px;width:auto}}
+  .nav-mid{display:flex;gap:2.1rem;align-items:center}
+  .nav-mid a{color:var(--muted);font-size:.92rem;font-weight:500;letter-spacing:.03em;position:relative;transition:color .25s}
+  .nav-mid a::after{content:"";position:absolute;left:0;bottom:-7px;width:0;height:1.5px;background:var(--gold);transition:width .3s var(--ease)}
+  .nav-mid a:hover{color:var(--white)}
+  .nav-mid a:hover::after{width:100%}
+  .nav-end{display:flex;align-items:center;gap:1rem}
+  .burger{display:none;width:46px;height:46px;border:1px solid var(--line-2);border-radius:4px;background:transparent;color:var(--white);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+  .burger span{width:20px;height:1.5px;background:currentColor;transition:transform .3s,opacity .3s}
+  .burger.x span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger.x span:nth-child(2){opacity:0}
+  .burger.x span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--black)}
+  .hero-media{position:absolute;inset:0;z-index:0;overflow:hidden}
+  .hero-media img{width:100%;height:118%;object-fit:cover;object-position:78% center;will-change:transform}
+  .hero-scrim{position:absolute;inset:0;z-index:1;background:
+    linear-gradient(90deg,var(--black) 2%,rgba(8,8,13,.9) 26%,rgba(8,8,13,.35) 55%,rgba(8,8,13,.05) 78%),
+    linear-gradient(180deg,rgba(8,8,13,.6) 0%,transparent 22%,transparent 55%,var(--black) 99%)}
+  .hero-glow{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;background:
+    radial-gradient(44% 40% at 18% 18%,rgba(105,69,185,.5),transparent 70%),
+    radial-gradient(40% 44% at 88% 82%,rgba(214,174,114,.28),transparent 72%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(120px,16vh,180px)}
+  .hero-inner{max-width:680px}
+  .hero-eyebrow{display:inline-block;margin-bottom:1.5rem}
+  .hero-name{font-family:'Cinzel',serif;font-weight:700;color:var(--white);line-height:.98;
+    font-size:clamp(3rem,10vw,7.2rem);letter-spacing:.02em;text-shadow:0 10px 50px rgba(0,0,0,.6)}
+  .hero-name .ln{display:block}
+  .hero-name .ln.two{color:transparent;background:linear-gradient(100deg,var(--gold-2),var(--gold) 55%,#b98a45);-webkit-background-clip:text;background-clip:text}
+  .hero-tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;color:rgba(245,242,237,.92);
+    font-size:clamp(1.5rem,3.6vw,2.5rem);line-height:1.2;margin-top:1.3rem}
+  .hero-sub{color:var(--muted);font-size:clamp(1rem,1.6vw,1.12rem);margin-top:1.2rem;max-width:44ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.4rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem 2.6rem;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line-2)}
+  .hero-stats .s b{font-family:'Cinzel',serif;font-weight:600;font-size:1.5rem;color:var(--gold);display:block;line-height:1}
+  .hero-stats .s span{font-size:.82rem;color:var(--muted);letter-spacing:.04em}
+  .hero-scroll{position:absolute;left:50%;transform:translateX(-50%);bottom:26px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:.5rem;color:var(--faint);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+  .hero-scroll .bar{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);position:relative;overflow:hidden}
+  .hero-scroll .bar::after{content:"";position:absolute;top:-50%;left:0;width:100%;height:50%;background:var(--gold);animation:drop 2.4s var(--ease) infinite}
+  @keyframes drop{0%{top:-50%}70%,100%{top:100%}}
+
+  /* luces ambientales animadas */
+  .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;z-index:0;pointer-events:none;mix-blend-mode:screen}
+  .orb.v{width:46vw;height:46vw;background:radial-gradient(circle,rgba(105,69,185,.6),transparent 68%);animation:float1 16s ease-in-out infinite}
+  .orb.g{width:40vw;height:40vw;background:radial-gradient(circle,rgba(214,174,114,.42),transparent 68%);animation:float2 20s ease-in-out infinite}
+  @keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(6%,-5%)}}
+  @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-5%,6%)}}
+
+  /* ---------- Secciones ---------- */
+  .sec{position:relative;padding:clamp(80px,11vw,150px) 0}
+  .sec-night{background:var(--night-2)}
+  .head{max-width:760px;margin-bottom:clamp(44px,6vw,74px)}
+  .head.center{margin-inline:auto;text-align:center}
+  .head .eyebrow{display:block;margin-bottom:1.1rem}
+  .head h2{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.9rem,4.6vw,3.3rem);color:var(--white);letter-spacing:.02em}
+  .head p{color:var(--muted);font-size:clamp(1.02rem,1.8vw,1.18rem);margin-top:1.2rem;max-width:58ch}
+  .head.center p{margin-inline:auto}
+
+  /* ---------- Vive el show (video destacado) ---------- */
+  .feature{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(30px,4vw,56px);align-items:center}
+  .frame{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;border:1px solid var(--line);
+    box-shadow:0 50px 90px -46px rgba(0,0,0,.9)}
+  .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .frame.yt{cursor:pointer;display:block}
+  .frame.yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .4s}
+  .frame.yt:hover img{transform:scale(1.05);filter:brightness(.78)}
+  .frame.yt .play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(214,174,114,.92);box-shadow:0 10px 40px -8px rgba(214,174,114,.8);transition:transform .35s var(--ease)}
+  .frame.yt .play svg{width:26px;height:26px;fill:var(--gold-ink);margin-left:4px}
+  .frame.yt:hover .play{transform:scale(1.12)}
+  .frame.yt:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+  .feature-info .eyebrow{display:block;margin-bottom:1rem}
+  .feature-info h3{font-family:'Cinzel',serif;font-weight:500;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--white)}
+  .feature-info p{color:var(--muted);margin:1rem 0 1.7rem;max-width:42ch}
+
+  /* ---------- Banner parallax ---------- */
+  .banner{position:relative;min-height:60vh;display:flex;align-items:center;overflow:hidden}
+  .banner-media{position:absolute;inset:0;z-index:0;overflow:hidden}
+  .banner-media img{width:100%;height:132%;object-fit:cover;object-position:center 30%;will-change:transform}
+  .banner::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,8,13,.62),rgba(8,8,13,.28) 55%,rgba(8,8,13,.72))}
+  .banner .wrap{position:relative;z-index:2;text-align:center;width:100%}
+  .banner h2{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;color:var(--white);
+    font-size:clamp(1.8rem,4.6vw,3.4rem);line-height:1.2;text-shadow:0 6px 30px rgba(0,0,0,.7);max-width:20ch;margin-inline:auto}
+
+  /* ---------- El artista ---------- */
+  .artist-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(36px,5vw,70px);align-items:center}
+  .artist-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);box-shadow:0 50px 90px -50px #000}
+  .artist-photo img{width:100%;height:100%;object-fit:cover}
+  .artist-photo .frameline{position:absolute;inset:14px;border:1px solid rgba(214,174,114,.35);border-radius:4px;pointer-events:none;z-index:2}
+  .artist-text .eyebrow{display:block;margin-bottom:1rem}
+  .artist-text h2{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.8rem,4vw,2.9rem);color:var(--white);margin-bottom:1.5rem}
+  .artist-text p{color:var(--muted);margin-bottom:1.15rem;max-width:58ch;font-size:1.05rem}
+  .artist-text p strong{color:var(--white);font-weight:600}
+  .artist-text em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-2);font-size:1.12em}
+  .pull{margin:1.8rem 0;padding-left:clamp(20px,3vw,34px);border-left:2px solid var(--gold);
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--white);line-height:1.3}
+
+  /* ---------- Tributo / Show ---------- */
+  .show-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,66px);align-items:center}
+  .show-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);box-shadow:0 50px 90px -50px #000}
+  .show-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+  .includes{list-style:none;display:grid;gap:1.05rem;margin:1.8rem 0}
+  .includes li{display:flex;gap:.9rem;align-items:flex-start}
+  .includes .tick{width:26px;height:26px;flex-shrink:0;border-radius:50%;background:rgba(214,174,114,.14);border:1px solid var(--line);display:grid;place-items:center;margin-top:2px}
+  .includes .tick svg{width:13px;height:13px;stroke:var(--gold)}
+  .includes b{display:block;color:var(--white);font-weight:600}
+  .includes span{color:var(--muted);font-size:.98rem}
+  .evts{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.4rem}
+  .evt{padding:.6rem 1.1rem;border:1px solid var(--line-2);border-radius:3px;font-size:.93rem;color:var(--muted);transition:all .3s}
+  .evt:hover{border-color:var(--gold);color:var(--white);background:var(--surface)}
+
+  /* ---------- Música / galería ---------- */
+  .vid-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(22px,3vw,34px)}
+  .vid .frame{box-shadow:0 30px 60px -36px rgba(0,0,0,.85)}
+  .vid .play{width:58px;height:58px}
+  .vid .play svg{width:20px;height:20px}
+  .vmeta{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:1.7rem 1.15rem .95rem;display:flex;flex-direction:column;gap:.22rem;
+    background:linear-gradient(transparent,rgba(8,8,13,.25) 32%,rgba(8,8,13,.92));pointer-events:none}
+  .vmeta b{font-family:'Cinzel',serif;font-weight:500;font-size:1.1rem;color:#fff;line-height:1.1}
+  .vmeta em{font-style:normal;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+  .vmeta em.own{color:var(--muted)}
+  /* cabecera de canal */
+  .yt-handle{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;padding:.6rem 1.25rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.92rem;font-weight:500;color:var(--white);background:var(--surface);transition:border-color .25s,color .25s}
+  .yt-handle svg{width:19px;height:19px;fill:#ff3b3b;flex-shrink:0}
+  .yt-handle .vv{color:var(--muted);font-weight:400}
+  .yt-handle:hover{border-color:var(--gold);color:var(--gold)}
+  .music-foot{text-align:center;margin-top:clamp(36px,5vw,54px)}
+  .stream{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.4rem}
+  .chip{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.1rem;border:1px solid var(--line-2);border-radius:999px;font-size:.9rem;font-weight:500;color:var(--white);transition:all .25s}
+  .chip svg{width:16px;height:16px}
+  .chip:hover{border-color:var(--gold);color:var(--gold)}
+  .chip[aria-disabled="true"]{color:var(--faint)}
+  .chip[aria-disabled="true"] .soon{font-size:.7rem;color:var(--faint)}
+
+  /* ---------- Galería / En escena ---------- */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gal .g{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -42px #000;cursor:pointer}
+  .gal .g img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .9s var(--ease),filter .5s}
+  .gal .g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(8,8,13,.72));opacity:0;transition:opacity .45s;pointer-events:none}
+  .gal .g:hover img{transform:scale(1.06)}
+  .gal .g:hover::after{opacity:1}
+  .gal .g figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;gap:.55rem;padding:1.2rem 1.1rem 1rem;
+    font-family:'Cinzel',serif;font-weight:500;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);
+    opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s;pointer-events:none}
+  .gal .g figcaption::before{content:"";width:16px;height:16px;flex-shrink:0;
+    background:currentColor;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 3h6v6'/><path d='M9 21H3v-6'/><path d='M21 3l-7 7'/><path d='M3 21l7-7'/></svg>") center/contain no-repeat;
+    mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 3h6v6'/><path d='M9 21H3v-6'/><path d='M21 3l-7 7'/><path d='M3 21l7-7'/></svg>") center/contain no-repeat}
+  .gal .g:hover figcaption{opacity:1;transform:none}
+  .gal-note{text-align:center;color:var(--faint);font-size:.8rem;letter-spacing:.05em;margin-top:1.6rem}
+
+  /* ---------- Lightbox ---------- */
+  .lb{position:fixed;inset:0;z-index:200;background:rgba(5,5,9,.95);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:clamp(16px,5vw,60px)}
+  .lb.open{display:flex;animation:lbin .3s ease}
+  @keyframes lbin{from{opacity:0}to{opacity:1}}
+  .lb img{max-width:92vw;max-height:84vh;border-radius:6px;border:1px solid var(--line);box-shadow:0 50px 120px -30px #000}
+  .lb-btn{position:absolute;background:rgba(245,242,237,.07);border:1px solid var(--line-2);color:var(--white);cursor:pointer;display:grid;place-items:center;border-radius:50%;transition:border-color .25s,color .25s,background .25s;line-height:1}
+  .lb-btn:hover{border-color:var(--gold);color:var(--gold);background:var(--surface)}
+  .lb-close{top:clamp(14px,4vh,34px);right:clamp(14px,4vw,34px);width:48px;height:48px;font-size:1.4rem}
+  .lb-nav{top:50%;transform:translateY(-50%);width:54px;height:54px;font-size:2rem;font-family:'Cinzel',serif}
+  .lb-nav.prev{left:clamp(10px,3vw,32px)}
+  .lb-nav.next{right:clamp(10px,3vw,32px)}
+  .lb-cap{position:absolute;left:0;right:0;bottom:clamp(16px,4vh,34px);text-align:center;color:var(--gold);
+    font-family:'Cinzel',serif;font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem}
+
+  /* ---------- Cifras reales ---------- */
+  .stats-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+  .stats-band .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding-block:clamp(40px,5vw,60px);text-align:center}
+  .stats-band .st b{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.8rem,3.5vw,2.6rem);color:var(--gold);display:block;line-height:1}
+  .stats-band .st span{color:var(--muted);font-size:.9rem;letter-spacing:.03em;margin-top:.4rem;display:block}
+
+  /* ---------- Repertorio marquee ---------- */
+  .rep{padding:clamp(60px,8vw,100px) 0;overflow:hidden}
+  .marquee{position:relative;display:flex;user-select:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .track{display:flex;flex-shrink:0;animation:marq 46s linear infinite}
+  .marquee:hover .track{animation-play-state:paused}
+  .track.r2{animation-duration:56s;animation-direction:reverse}
+  .track .it{display:inline-flex;align-items:center;gap:1.5rem;padding:0 1.5rem;font-family:'Cinzel',serif;font-weight:500;font-size:clamp(1.4rem,3.6vw,2.5rem);color:var(--white);white-space:nowrap}
+  .track .it::after{content:"✦";color:var(--gold);font-size:.5em;font-family:'Inter',sans-serif}
+  .track .it.gh{color:transparent;-webkit-text-stroke:1px rgba(214,174,114,.35)}
+  .rep-foot{text-align:center;color:var(--muted);margin-top:clamp(34px,5vw,52px);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  /* ---------- Contrataciones ---------- */
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,66px);align-items:center}
+  .book-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);box-shadow:0 50px 90px -50px #000}
+  .book-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .steps{list-style:none;display:grid;gap:1.4rem;margin:1.8rem 0}
+  .steps li{display:flex;gap:1rem;align-items:flex-start}
+  .steps .n{font-family:'Cinzel',serif;font-weight:600;color:var(--gold);font-size:1.3rem;line-height:1;flex-shrink:0;width:2rem}
+  .steps b{display:block;color:var(--white);font-weight:600;margin-bottom:.1rem}
+  .steps span{color:var(--muted);font-size:.97rem}
+
+  /* ---------- Contacto ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,5vw,70px);align-items:start}
+  .contact-info .eyebrow{display:block;margin-bottom:1rem}
+  .contact-info h2{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.9rem,4.4vw,3rem);color:var(--white);margin-bottom:1.2rem}
+  .contact-info>p{color:var(--muted);max-width:44ch;margin-bottom:2.2rem;font-size:1.06rem}
+  .cx{list-style:none;display:grid;gap:1.4rem}
+  .cx li{display:flex;align-items:center;gap:1rem}
+  .cx .ic{width:46px;height:46px;flex-shrink:0;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;background:var(--surface)}
+  .cx .ic svg{width:19px;height:19px;stroke:var(--gold)}
+  .cx-soc{display:flex;gap:.5rem;margin-top:.5rem}
+  .cx-soc a{width:34px;height:34px;border:1px solid var(--line-2);border-radius:6px;display:grid;place-items:center;transition:all .25s}
+  .cx-soc a:hover{border-color:var(--gold);background:var(--surface)}
+  .cx-soc svg{width:16px;height:16px;stroke:var(--muted);fill:none}
+  .cx-soc a:hover svg{stroke:var(--gold)}
+  .cx-soc .tk svg{fill:var(--muted);stroke:none}
+  .cx-soc a.tk:hover svg{fill:var(--gold)}
+  .cx b{font-weight:600;color:var(--white)}
+  .cx small{display:block;color:var(--muted)}
+  form{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:clamp(24px,4vw,40px)}
+  .fld{margin-bottom:1.15rem}
+  .fld label{display:block;font-size:.88rem;font-weight:500;margin-bottom:.5rem;color:var(--white)}
+  .fld input,.fld select,.fld textarea{width:100%;padding:.95rem 1.05rem;border-radius:5px;background:var(--night-2);border:1px solid var(--line-2);color:var(--white);font-family:inherit;font-size:1rem;transition:border-color .2s,box-shadow .2s}
+  .fld input::placeholder,.fld textarea::placeholder{color:var(--faint)}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,174,114,.16)}
+  .fld textarea{resize:vertical;min-height:94px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  form .btn--gold{width:100%;margin-top:.4rem;padding:1.1rem}
+  form .note{text-align:center;color:var(--faint);font-size:.82rem;margin-top:1rem}
+
+  /* ---------- Footer ---------- */
+  .ft{background:var(--black);border-top:1px solid var(--line);padding:clamp(56px,7vw,80px) 0 32px}
+  .ft-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:clamp(32px,5vw,56px);margin-bottom:clamp(40px,5vw,56px)}
+  .ft-brand .brand{margin-bottom:1.1rem}
+  .ft-brand p{color:var(--muted);max-width:34ch}
+  .ft-col h4{font-family:'Inter',sans-serif;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+  .ft-col a,.ft-col p{display:block;color:var(--muted);margin-bottom:.65rem;font-size:.95rem;transition:color .2s}
+  .ft-col a:hover{color:var(--white)}
+  .soc{display:flex;gap:.7rem;margin-top:.4rem}
+  .soc a{width:44px;height:44px;border:1px solid var(--line-2);border-radius:6px;display:grid;place-items:center;transition:all .25s}
+  .soc a:hover{border-color:var(--gold);background:var(--surface)}
+  .soc svg{width:19px;height:19px;stroke:var(--muted);fill:none}
+  .soc a:hover svg{stroke:var(--gold)}
+  .soc .tk svg{fill:var(--muted);stroke:none}
+  .soc a.tk:hover svg{fill:var(--gold)}
+  .ft-btm{border-top:1px solid var(--line-2);padding-top:26px;display:flex;justify-content:space-between;align-items:center;gap:1rem 1.6rem;flex-wrap:wrap;color:var(--faint);font-size:.84rem}
+  .ft-legal{display:flex;gap:1.3rem;flex-wrap:wrap}
+  .ft-legal a{color:var(--faint);transition:color .25s}
+  .ft-legal a:hover{color:var(--gold)}
+  .legal-modal{position:fixed;inset:0;z-index:130;display:none;align-items:center;justify-content:center;padding:5vw 4vw;background:rgba(4,4,8,.86);backdrop-filter:blur(7px)}
+  .legal-modal.open{display:flex}
+  .legal-box{position:relative;background:var(--night);border:1px solid var(--line);border-radius:14px;max-width:720px;width:100%;max-height:84vh;overflow-y:auto;padding:clamp(26px,4vw,46px);box-shadow:0 36px 90px -24px rgba(0,0,0,.75)}
+  .legal-close{position:absolute;top:12px;right:16px;background:none;border:none;color:var(--muted);font-size:2rem;line-height:1;cursor:pointer;transition:color .25s}
+  .legal-close:hover{color:var(--gold)}
+  .legal-box h3{font-family:'Cinzel',serif;font-weight:600;font-size:clamp(1.4rem,3vw,1.7rem);color:var(--white);margin-bottom:.2rem;padding-right:2rem}
+  .legal-body .upd{color:var(--faint);font-size:.8rem;margin-bottom:1.4rem}
+  .legal-body h4{color:var(--gold);font-size:.95rem;font-weight:600;margin:1.4rem 0 .4rem}
+  .legal-body p{color:var(--muted);font-size:.92rem;line-height:1.75;margin-bottom:.7rem}
+  .legal-body strong{color:var(--white);font-weight:600}
+
+  /* ---------- WhatsApp flotante ---------- */
+  .wa{position:fixed;right:clamp(16px,3vw,26px);bottom:clamp(16px,3vw,26px);z-index:95;width:58px;height:58px;border-radius:50%;
+    background:linear-gradient(135deg,var(--gold),var(--gold-2));display:grid;place-items:center;
+    box-shadow:0 14px 34px -8px rgba(214,174,114,.6);transition:transform .25s,box-shadow .25s}
+  .wa:hover{transform:scale(1.08);box-shadow:0 18px 40px -8px rgba(214,174,114,.8)}
+  .wa svg{width:30px;height:30px;fill:var(--gold-ink)}
+
+  /* ---------- Animaciones (solo con .anim) ---------- */
+  .anim [data-reveal]{opacity:0;transform:translateY(34px)}
+  .anim .hero-eyebrow,.anim .hero-name .ln,.anim .hero-tagline,.anim .hero-sub,.anim .hero-cta,.anim .hero-stats,.anim .hero-scroll{opacity:0}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:1000px){
+    .feature,.artist-grid,.show-grid,.book-grid,.contact-grid{grid-template-columns:1fr}
+    .feature{gap:30px}
+    .artist-photo{aspect-ratio:4/3;max-width:460px}
+    .show-photo,.book-photo{aspect-ratio:16/10}
+    .gal{grid-template-columns:repeat(2,1fr)}
+    .ft-top{grid-template-columns:1fr 1fr}
+    .ft-brand{grid-column:1/-1}
+    .hero-media img{object-position:72% center}
+  }
+  @media(max-width:820px){
+    .nav-mid{position:fixed;inset:0 0 0 auto;width:min(330px,84vw);flex-direction:column;justify-content:center;align-items:flex-start;gap:1.7rem;
+      padding:2rem 2.3rem;background:rgba(8,8,13,.97);backdrop-filter:blur(20px);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .45s var(--ease);z-index:80}
+    .nav-mid.open{transform:none}
+    .nav-mid a{font-family:'Cinzel',serif;font-size:1.3rem;color:var(--white)}
+    .burger{display:flex}
+  }
+  @media(max-width:680px){
+    .vid-grid,.two{grid-template-columns:1fr}
+    .gal{gap:12px}
+    .stats-band .wrap{grid-template-columns:1fr;gap:1.6rem}
+    .nav-end .btn{display:none}
+    .ft-top{grid-template-columns:1fr}
+    .ft-btm{flex-direction:column;gap:.4rem}
+    .hero-media img{object-position:68% center}
+    .hero-scroll{display:none}
+  }
+  @media(max-width:400px){
+    .btn{padding:.9rem 1.4rem}
+    .hero-stats{gap:1.2rem 1.8rem}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .orb,.hero-scroll .bar::after{animation:none}
+    .track{animation:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Kreyss Valles — inicio"><img class="mk-img" src="img/logo-mark.png" alt="" width="53" height="34" /><span class="bt">Kreyss Valles</span></a>
+    <nav class="nav-mid" id="menu">
+      <a href="#artista">El artista</a>
+      <a href="#tributo">Tributo</a>
+      <a href="#musica">Música</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contrataciones">Contrataciones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav-end">
+      <a href="#contacto" class="btn btn--gold btn--sm">Contratar</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero-media"><img src="img/hero.jpg" alt="Kreyss Valles cantando en el escenario bajo luces de concierto" fetchpriority="high" /></div>
+  <div class="hero-scrim"></div>
+  <div class="hero-glow"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="hero-eyebrow eyebrow">Show tributo a Enrique Iglesias</span>
+      <h1 class="hero-name"><span class="ln">Kreyss</span><span class="ln two">Valles</span></h1>
+      <p class="hero-tagline">El romance hecho espectáculo.</p>
+      <p class="hero-sub">Cantante de baladas románticas con música propia, y un tributo en vivo a Enrique Iglesias para tu evento.</p>
+      <div class="hero-cta">
+        <a href="#show" class="btn btn--gold">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Ver el show
+        </a>
+        <a href="#contacto" class="btn btn--ghost">Contratar ahora</a>
+      </div>
+      <div class="hero-stats">
+        <div class="s"><b>4</b><span>Temas propios</span></div>
+        <div class="s"><b>+65&nbsp;mil</b><span>Reproducciones</span></div>
+        <div class="s"><b>En vivo</b><span>100% cantado</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">Desliza<span class="bar"></span></div>
+</section>
+
+<!-- ============ VIVE EL SHOW ============ -->
+<section class="sec" id="show">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="eyebrow">Vive el show</span>
+      <h2>Míralo cantar</h2>
+      <p>Una presentación vale más que mil palabras. Dale play y siente la voz y la emoción que lleva a cada escenario.</p>
+    </div>
+    <div class="feature">
+      <a class="frame yt" data-id="lDmM2c9UQbo" href="https://www.youtube.com/watch?v=lDmM2c9UQbo" target="_blank" rel="noopener" aria-label="Reproducir Quiero Abrazarte" data-reveal>
+        <img src="thumbs/lDmM2c9UQbo.jpg" alt="Kreyss Valles — Quiero Abrazarte" loading="lazy" />
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+      </a>
+      <div class="feature-info" data-reveal>
+        <span class="eyebrow">Video oficial</span>
+        <h3>Quiero Abrazarte</h3>
+        <p>Su balada más escuchada: el sello romántico de Kreyss Valles en estado puro.</p>
+        <a href="#musica" class="btn btn--ghost">Ver más videos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANNER PARALLAX ============ -->
+<section class="banner">
+  <div class="banner-media"><img src="img/scene.jpg" alt="Kreyss Valles en concierto bajo luces azules" loading="lazy" /></div>
+  <div class="wrap">
+    <h2 class="cormorant">Donde suena su voz, la noche se vuelve inolvidable.</h2>
+  </div>
+</section>
+
+<!-- ============ EL ARTISTA ============ -->
+<section class="sec" id="artista">
+  <div class="wrap artist-grid">
+    <div class="artist-photo" data-reveal>
+      <img src="img/backstage.jpg" alt="Retrato de Kreyss Valles entre bastidores" loading="lazy" />
+      <span class="frameline"></span>
+    </div>
+    <div class="artist-text" data-reveal>
+      <span class="eyebrow">El artista</span>
+      <h2>La voz detrás del romance</h2>
+      <p><strong>Kreyss Valles</strong> es cantante peruano de baladas románticas. Con temas propios como <em>Quiero Abrazarte</em>, <em>Solo Con Verte</em>, <em>Me Pasé</em> y <em>Te Necesito</em>, ha forjado una voz cálida y apasionada que conecta con quien lo escucha.</p>
+      <blockquote class="pull">“Cantar como Enrique no es imitar una voz: es transmitir su emoción.”</blockquote>
+      <p>Su estilo bebe del romanticismo latino de Enrique Iglesias, a quien rinde homenaje en su <strong>show tributo</strong> con clásicos como <em>Héroe</em>. Canta <strong>100% en vivo</strong>, con la entrega de un artista de verdad.</p>
+      <a href="#contacto" class="btn btn--ghost">Contratar a Kreyss</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRIBUTO A ENRIQUE IGLESIAS ============ -->
+<section class="sec sec-night" id="tributo">
+  <div class="wrap show-grid">
+    <div class="show-text" data-reveal>
+      <span class="eyebrow">Tributo a Enrique Iglesias</span>
+      <h2 class="cinzel" style="font-size:clamp(1.8rem,4vw,2.9rem);color:var(--white);margin:1rem 0 .4rem">Un espectáculo que enamora</h2>
+      <p style="color:var(--muted);max-width:52ch">Kreyss revive los grandes éxitos de Enrique Iglesias en vivo y adapta el repertorio, el formato y la duración a la noche que imaginas. Un homenaje independiente, hecho con respeto y pasión.</p>
+      <ul class="includes">
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>100% en vivo</b>Cada canción cantada en directo, sin playback.</span></li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Repertorio a medida</b>Del primer baile romántico a los himnos de fiesta.</span></li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Formato flexible</b>Desde pista musical en solitario hasta banda en vivo.</span></li>
+      </ul>
+    </div>
+    <div class="show-photo" data-reveal>
+      <img src="img/romantic.jpg" alt="Kreyss Valles interpretando una balada romántica en vivo" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÚSICA / GALERÍA ============ -->
+<section class="sec" id="musica">
+  <div class="wrap">
+    <div class="head center" data-reveal>
+      <span class="eyebrow">Música y videos</span>
+      <h2>Su música</h2>
+      <p>Sus temas propios y su homenaje a Enrique Iglesias. Toca cualquiera para reproducirlo.</p>
+      <a class="yt-handle" href="https://www.youtube.com/@kreyssvalles3732/videos" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 001 7.5 31 31 0 00.6 12 31 31 0 001 16.5a3 3 0 002.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 002.1-2.1A31 31 0 0023.4 12 31 31 0 0023 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg>
+        @kreyssvalles3732 <span class="vv">· Ver todos los videos</span>
+      </a>
+    </div>
+    <div class="vid-grid" id="vidGrid"><!-- Los videos se generan desde la lista VIDEOS (ver script al final) --></div>
+    <div class="music-foot" data-reveal>
+      <div class="stream">
+        <a class="chip" href="https://www.youtube.com/@kreyssvalles3732/videos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 001 7.5 31 31 0 00.6 12 31 31 0 001 16.5a3 3 0 002.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 002.1-2.1A31 31 0 0023.4 12 31 31 0 0023 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg>YouTube</a>
+        <a class="chip" href="https://www.tiktok.com/@tributoenriqueiglesias" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.9v12.3a2.3 2.3 0 11-2.3-2.3c.2 0 .41.03.6.08v-3.02a5.33 5.33 0 00-.6-.04 5.33 5.33 0 105.33 5.33V8.86a7.2 7.2 0 004.29 1.4V7.33a4.29 4.29 0 01-2.88-1.11A4.29 4.29 0 0116.5 3z"/></svg>TikTok</a>
+        <a class="chip" href="https://www.facebook.com/share/1d8rC37sT4/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.46 1.47-3.82 3.72-3.82 1.08 0 2.2.19 2.2.19v2.42h-1.24c-1.22 0-1.6.76-1.6 1.54V12h2.72l-.43 2.9h-2.29v7A10 10 0 0022 12z"/></svg>Facebook</a>
+        <a class="chip" href="https://www.instagram.com/kreyssvalles_tributo_ei" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERÍA / EN ESCENA ============ -->
+<section class="sec sec-night" id="galeria">
+  <div class="wrap">
+    <div class="head center" data-reveal>
+      <span class="eyebrow">En escena</span>
+      <h2>Presencia de escenario</h2>
+      <p>La fuerza y el romanticismo que Kreyss Valles lleva a cada presentación.</p>
+    </div>
+    <div class="gal" id="gal"><!-- Las fotos se generan desde la lista GALERIA (ver script al final) --></div>
+    <p class="gal-note">Imágenes promocionales.</p>
+  </div>
+</section>
+
+<!-- ============ CIFRAS REALES ============ -->
+<section class="stats-band">
+  <div class="wrap">
+    <div class="st" data-reveal><b>1.16&nbsp;mil</b><span>Suscriptores en YouTube</span></div>
+    <div class="st" data-reveal><b>+65&nbsp;mil</b><span>Reproducciones</span></div>
+    <div class="st" data-reveal><b>5</b><span>Videos oficiales</span></div>
+  </div>
+</section>
+
+<!-- ============ REPERTORIO ============ -->
+<section class="rep" id="repertorio">
+  <div class="wrap head center" data-reveal>
+    <span class="eyebrow">Repertorio</span>
+    <h2 class="cinzel" style="font-size:clamp(1.9rem,4.4vw,3rem);color:var(--white);margin-top:1rem">Los éxitos que todos esperan</h2>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span class="it">Bailando</span><span class="it gh">Hero</span><span class="it">Súbeme la Radio</span><span class="it gh">Escapar</span><span class="it">Nunca Te Olvidaré</span><span class="it gh">El Perdedor</span><span class="it">Cuando Me Enamoro</span>
+      <span class="it">Bailando</span><span class="it gh">Hero</span><span class="it">Súbeme la Radio</span><span class="it gh">Escapar</span><span class="it">Nunca Te Olvidaré</span><span class="it gh">El Perdedor</span><span class="it">Cuando Me Enamoro</span>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true" style="margin-top:.5rem">
+    <div class="track r2">
+      <span class="it gh">Duele el Corazón</span><span class="it">Loco</span><span class="it gh">Bailamos</span><span class="it">Experiencia Religiosa</span><span class="it gh">Ríndela</span><span class="it">Takin' Back My Love</span>
+      <span class="it gh">Duele el Corazón</span><span class="it">Loco</span><span class="it gh">Bailamos</span><span class="it">Experiencia Religiosa</span><span class="it gh">Ríndela</span><span class="it">Takin' Back My Love</span>
+    </div>
+  </div>
+  <p class="rep-foot">…y muchos más éxitos de Enrique Iglesias. En su show también suenan sus propios temas.</p>
+</section>
+
+<!-- ============ CONTRATACIONES ============ -->
+<section class="sec sec-night" id="contrataciones">
+  <div class="wrap book-grid">
+    <div class="book-photo" data-reveal>
+      <img src="img/live1.jpg" alt="Kreyss Valles en pleno concierto bajo luces de escenario" loading="lazy" />
+    </div>
+    <div class="book-text" data-reveal>
+      <span class="eyebrow">Contrataciones</span>
+      <h2 class="cinzel" style="font-size:clamp(1.8rem,4vw,2.9rem);color:var(--white);margin:1rem 0 .6rem">Lleva el show a tu evento</h2>
+      <p style="color:var(--muted);max-width:50ch">Ideal para bodas, aniversarios, eventos corporativos, festivales y fiestas privadas.</p>
+      <div class="evts">
+        <span class="evt">Bodas</span><span class="evt">Aniversarios</span><span class="evt">Eventos corporativos</span><span class="evt">Fiestas privadas</span><span class="evt">Festivales</span><span class="evt">Discotecas</span><span class="evt">Teatros</span>
+      </div>
+      <ol class="steps">
+        <li><span class="n">01</span><span><b>Escríbenos</b>Cuéntanos la fecha, el lugar y el tipo de evento.</span></li>
+        <li><span class="n">02</span><span><b>Arma tu show</b>Definimos repertorio, formato y duración a tu medida.</span></li>
+        <li><span class="n">03</span><span><b>Disfruta la noche</b>Kreyss se encarga de que sea inolvidable.</span></li>
+      </ol>
+      <a href="#contacto" class="btn btn--gold">Pedir disponibilidad</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="sec" id="contacto">
+  <div class="wrap contact-grid">
+    <div class="contact-info" data-reveal>
+      <span class="eyebrow">Contacto</span>
+      <h2>Hablemos de tu evento</h2>
+      <p>Cuéntame los detalles y te responderé por WhatsApp con disponibilidad y presupuesto. Sin compromiso.</p>
+      <ul class="cx">
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.8 2z"/></svg></span>
+          <span><b>WhatsApp / Teléfono</b><small>+51 969 880 518</small></span>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+          <span><b>Redes</b>
+            <span class="cx-soc">
+              <a href="https://www.youtube.com/@kreyssvalles3732/videos" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+              <a href="https://www.instagram.com/kreyssvalles_tributo_ei" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+              <a href="https://www.tiktok.com/@tributoenriqueiglesias" target="_blank" rel="noopener" aria-label="TikTok" class="tk"><svg viewBox="0 0 24 24"><path d="M16.5 3h-2.9v12.3a2.3 2.3 0 11-2.3-2.3c.2 0 .41.03.6.08v-3.02a5.33 5.33 0 00-.6-.04 5.33 5.33 0 105.33 5.33V8.86a7.2 7.2 0 004.29 1.4V7.33a4.29 4.29 0 01-2.88-1.11A4.29 4.29 0 0116.5 3z"/></svg></a>
+              <a href="https://www.facebook.com/share/1d8rC37sT4/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            </span>
+          </span>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><b>Zona de actuación</b><small>Perú y disponibilidad internacional</small></span>
+        </li>
+      </ul>
+    </div>
+
+    <form id="booking" data-reveal>
+      <div class="fld">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+      </div>
+      <div class="two">
+        <div class="fld">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono" required />
+        </div>
+        <div class="fld">
+          <label for="fecha">Fecha del evento</label>
+          <input type="date" id="fecha" name="fecha" />
+        </div>
+      </div>
+      <div class="fld">
+        <label for="tipo">Tipo de evento</label>
+        <select id="tipo" name="tipo" required>
+          <option value="" disabled selected>Selecciona una opción</option>
+          <option>Boda</option>
+          <option>Evento corporativo</option>
+          <option>Fiesta privada / cumpleaños</option>
+          <option>Discoteca / festival</option>
+          <option>Teatro</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label for="mensaje">Cuéntame sobre tu evento</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Ciudad, número de invitados, horario aproximado…"></textarea>
+      </div>
+      <button type="submit" class="btn btn--gold">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+        Enviar por WhatsApp
+      </button>
+      <p class="note">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a href="#top" class="brand ft-logo" aria-label="Kreyss Valles — inicio"><img src="img/logo.png" alt="Kreyss Valles" width="190" /></a>
+        <p>Cantante romántico con música propia y show tributo a Enrique Iglesias, en vivo para tu evento.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Explora</h4>
+        <a href="#artista">El artista</a>
+        <a href="#tributo">Tributo</a>
+        <a href="#musica">Música</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contrataciones">Contrataciones</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="ft-col">
+        <h4>Contacto</h4>
+        <p>+51 969 880 518</p>
+        <p>Perú · Internacional</p>
+        <div class="soc">
+          <a href="https://www.youtube.com/@kreyssvalles3732/videos" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.instagram.com/kreyssvalles_tributo_ei" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.tiktok.com/@tributoenriqueiglesias" target="_blank" rel="noopener" aria-label="TikTok" class="tk"><svg viewBox="0 0 24 24"><path d="M16.5 3h-2.9v12.3a2.3 2.3 0 11-2.3-2.3c.2 0 .41.03.6.08v-3.02a5.33 5.33 0 00-.6-.04 5.33 5.33 0 105.33 5.33V8.86a7.2 7.2 0 004.29 1.4V7.33a4.29 4.29 0 01-2.88-1.11A4.29 4.29 0 0116.5 3z"/></svg></a>
+          <a href="https://www.facebook.com/share/1d8rC37sT4/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="ft-btm">
+      <span>© <span id="year"></span> Kreyss Valles. Todos los derechos reservados.</span>
+      <span class="ft-legal">
+        <a href="#" data-legal="terminos">Términos y condiciones</a>
+        <a href="#" data-legal="privacidad">Política de privacidad</a>
+        <a href="#" data-legal="cookies">Política de cookies</a>
+      </span>
+      <span>Show tributo independiente — no afiliado a Enrique Iglesias.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL LEGAL ============ -->
+<div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle" aria-hidden="true">
+  <div class="legal-box" role="document">
+    <button class="legal-close" id="legalClose" aria-label="Cerrar">&times;</button>
+    <h3 id="legalTitle"></h3>
+    <div class="legal-body" id="legalBody"></div>
+  </div>
+</div>
+<div hidden>
+  <div id="doc-terminos" data-title="Términos y condiciones">
+    <p class="upd">Última actualización: diciembre de 2026</p>
+    <p>Al acceder y usar este sitio web aceptas los presentes Términos y condiciones. Si no estás de acuerdo con ellos, te pedimos no utilizar el sitio.</p>
+    <h4>1. Objeto del sitio</h4>
+    <p>Este es un sitio informativo y de contacto para conocer al artista <strong>Kreyss Valles</strong> y solicitar su contratación para eventos.</p>
+    <h4>2. Tributo independiente</h4>
+    <p>El espectáculo de homenaje a Enrique Iglesias es un <strong>tributo artístico independiente</strong>. Kreyss Valles no está afiliado, asociado ni respaldado por Enrique Iglesias ni por sus representantes. Las marcas, nombres y canciones mencionados pertenecen a sus respectivos titulares.</p>
+    <h4>3. Contenido e imágenes</h4>
+    <p>Los textos e imágenes de este sitio son <strong>material promocional ilustrativo</strong>, cuyo fin es transmitir el estilo del show. No constituyen necesariamente el registro de una actuación específica.</p>
+    <h4>4. Contrataciones</h4>
+    <p>El envío del formulario o de un mensaje por WhatsApp constituye una <strong>solicitud de información</strong>, no un contrato. Las condiciones de cada presentación (fecha, precio, lugar y servicios) se acuerdan de forma directa entre las partes antes de confirmar cualquier evento.</p>
+    <h4>5. Propiedad intelectual</h4>
+    <p>Los contenidos propios de este sitio —música propia, logotipo, textos y fotografías del artista— pertenecen a Kreyss Valles y no pueden usarse sin autorización previa.</p>
+    <h4>6. Enlaces a terceros</h4>
+    <p>El sitio enlaza a plataformas externas (YouTube, Instagram, TikTok, Facebook y WhatsApp), que se rigen por sus propios términos y políticas. No nos responsabilizamos por su contenido.</p>
+    <h4>7. Responsabilidad</h4>
+    <p>El sitio se ofrece "tal cual", sin garantía de disponibilidad ininterrumpida. En la medida permitida por la ley, no asumimos responsabilidad por daños derivados del uso del sitio o de los servicios de terceros enlazados.</p>
+    <h4>8. Legislación aplicable</h4>
+    <p>Estos términos se rigen e interpretan conforme a las leyes de la República del Perú.</p>
+    <h4>9. Contacto</h4>
+    <p>Para cualquier consulta sobre estos términos, escríbenos por WhatsApp al +51 969 880 518.</p>
+  </div>
+  <div id="doc-privacidad" data-title="Política de privacidad">
+    <p class="upd">Última actualización: diciembre de 2026</p>
+    <p>Esta Política de privacidad explica cómo se tratan los datos que nos facilitas a través de este sitio web de Kreyss Valles.</p>
+    <h4>1. Responsable</h4>
+    <p><strong>Kreyss Valles</strong>. Contacto: WhatsApp +51 969 880 518.</p>
+    <h4>2. Qué datos recogemos</h4>
+    <p>Al usar el formulario de contacto nos facilitas voluntariamente tu <strong>nombre, teléfono</strong> y los <strong>detalles de tu evento</strong> (tipo, fecha y mensaje).</p>
+    <h4>3. Para qué los usamos</h4>
+    <p>Utilizamos esos datos únicamente para responder tu solicitud y coordinar la posible contratación de tu evento. No los compartimos con terceros ajenos a esa finalidad.</p>
+    <h4>4. Cómo se envían</h4>
+    <p>Este sitio <strong>no almacena tus datos en ningún servidor ni base de datos propia</strong>. Al enviar el formulario, la información se abre directamente en WhatsApp para que seas tú quien la envíe a Kreyss Valles. La conversación se realiza y se conserva en WhatsApp, sujeta a su propia política de privacidad.</p>
+    <h4>5. Servicios de terceros</h4>
+    <p>El sitio muestra videos de YouTube (en modo de privacidad mejorada) y usa tipografías de Google Fonts. Estos servicios pueden recibir datos técnicos, como tu dirección IP, conforme a sus propias políticas.</p>
+    <h4>6. Cookies</h4>
+    <p>Este sitio no instala cookies de seguimiento ni herramientas de analítica propias. Consulta nuestra Política de cookies para más detalle.</p>
+    <h4>7. Tus derechos</h4>
+    <p>Puedes solicitar acceder, corregir o eliminar tus datos escribiéndonos por WhatsApp. Atenderemos tu solicitud en un plazo razonable.</p>
+    <h4>8. Marco legal</h4>
+    <p>El tratamiento de datos se rige por la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su reglamento.</p>
+  </div>
+  <div id="doc-cookies" data-title="Política de cookies">
+    <p class="upd">Última actualización: diciembre de 2026</p>
+    <p>Esta Política de cookies explica el uso de cookies y tecnologías similares en este sitio web de Kreyss Valles.</p>
+    <h4>1. ¿Este sitio usa cookies?</h4>
+    <p>Este sitio <strong>no instala cookies propias de seguimiento, publicidad ni analítica</strong>. No creamos perfiles de navegación ni rastreamos tu actividad.</p>
+    <h4>2. Cookies de terceros</h4>
+    <p>Algunos contenidos incrustados pueden instalar cookies cuando interactúas con ellos:</p>
+    <p>• <strong>YouTube:</strong> los videos se cargan en modo de privacidad mejorada (youtube-nocookie), que evita cookies hasta que reproduces un video; al darle play, YouTube/Google pueden instalarlas conforme a su política.<br>• <strong>Google Fonts:</strong> las tipografías se cargan desde Google, que puede recibir datos técnicos como tu dirección IP.<br>• <strong>Redes sociales:</strong> los enlaces a Instagram, TikTok, Facebook, YouTube y WhatsApp te llevan a esas plataformas, que aplican sus propias cookies y políticas.</p>
+    <h4>3. Cómo gestionar las cookies</h4>
+    <p>Puedes bloquear o eliminar las cookies desde la configuración de tu navegador. Ten en cuenta que, al hacerlo, algunos contenidos incrustados (como los videos) podrían no funcionar correctamente.</p>
+    <h4>4. Más información</h4>
+    <p>Para cualquier consulta sobre esta política, escríbenos por WhatsApp al +51 969 880 518.</p>
+  </div>
+</div>
+
+<a href="https://wa.me/51969880518?text=%C2%A1Hola%20Kreyss!%20%F0%9F%8E%A4%0A%0AVi%20tu%20p%C3%A1gina%20y%20me%20gustar%C3%ADa%20contratarte%20para%20un%20evento.%20%C2%BFMe%20compartes%20tu%20disponibilidad%20y%20presupuesto%3F%20%E2%9C%A8" class="wa" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.511 5.26l-.999 3.648 3.477-.917zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" fill="#fff"/></svg>
+</a>
+
+<!-- ============ LIGHTBOX GALERÍA ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galería ampliada">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Cerrar">&times;</button>
+  <button class="lb-btn lb-nav prev" id="lbPrev" aria-label="Foto anterior">&lsaquo;</button>
+  <img id="lbImg" src="" alt="" />
+  <button class="lb-btn lb-nav next" id="lbNext" aria-label="Foto siguiente">&rsaquo;</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+  const WHATSAPP = "51969880518"; // Número real de WhatsApp (Perú +51), solo dígitos.
+
+  /* ============================================================
+     ====  CONTENIDO EDITABLE: FOTOS Y VIDEOS  ==================
+     ============================================================
+     ► AÑADIR UNA FOTO a la galería:
+         1) Sube el archivo a la carpeta  img/
+         2) Agrega una línea abajo:   { img:"img/mi-foto.jpg", txt:"Leyenda" },
+     ► AÑADIR UN VIDEO a la sección Música:
+         Agrega una línea abajo con el ID de YouTube (lo que va después de  watch?v= ).
+         No necesitas subir miniatura: se toma automática de YouTube.
+         embed:true  = se reproduce dentro de la web.
+         embed:false = se abre en YouTube (úsalo si el video tiene la inserción desactivada).
+     ============================================================ */
+  const GALERIA = [
+    { img:"img/live2.jpg",     txt:"Acústico en vivo" },
+    { img:"img/show.jpg",      txt:"En escena" },
+    { img:"img/stage.jpg",     txt:"Luces de concierto" },
+    { img:"img/live1.jpg",     txt:"En concierto" },
+    { img:"img/backstage.jpg", txt:"Entre bastidores" },
+    { img:"img/portrait.jpg",  txt:"Retrato" }
+  ];
+  const VIDEOS = [
+    { id:"nmwpJMRG8Yc", titulo:"Héroe",          tag:"Tributo",     embed:false },
+    { id:"lJp8td7TUXY", titulo:"Solo Con Verte", tag:"Tema propio", embed:true  },
+    { id:"KUYtvYSsYgY", titulo:"Me Pasé",        tag:"Tema propio", embed:true  },
+    { id:"uGX6plXeYN4", titulo:"Te Necesito",    tag:"Tema propio", embed:true  }
+  ];
+
+  // Genera las tarjetas de video desde la lista VIDEOS
+  const vidGrid = document.getElementById('vidGrid');
+  if (vidGrid) {
+    vidGrid.innerHTML = VIDEOS.map(v => {
+      const thumb = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+      const tag = v.embed ? v.tag : v.tag + ' · YouTube';
+      const inner = `<img src="${thumb}" alt="Kreyss Valles — ${v.titulo}" loading="lazy" />`
+        + `<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>`
+        + `<span class="vmeta"><b>${v.titulo}</b><em${v.embed ? ' class="own"' : ''}>${tag}</em></span>`;
+      const attrs = v.embed
+        ? `data-id="${v.id}" aria-label="Reproducir ${v.titulo}"`
+        : `data-embed="no" aria-label="Ver ${v.titulo} en YouTube"`;
+      return `<div class="vid"><a class="frame yt" ${attrs} href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">${inner}</a></div>`;
+    }).join('');
+  }
+
+  // Genera las fotos de la galería desde la lista GALERIA
+  const galBox = document.getElementById('gal');
+  if (galBox) {
+    galBox.innerHTML = GALERIA.map(g =>
+      `<figure class="g"><img src="${g.img}" alt="${g.txt} — Kreyss Valles" loading="lazy" /><figcaption>${g.txt}</figcaption></figure>`
+    ).join('');
+  }
+
+  // Header sticky
+  const hdr = document.getElementById('hdr');
+  const onScroll = () => hdr.classList.toggle('stuck', window.scrollY > 40);
+  onScroll(); addEventListener('scroll', onScroll, {passive:true});
+
+  // Menú móvil
+  const burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  const toggle = (o) => { menu.classList.toggle('open', o); burger.classList.toggle('x', o); burger.setAttribute('aria-expanded', o); };
+  burger.addEventListener('click', () => toggle(!menu.classList.contains('open')));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggle(false)));
+
+  // Año
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Videos: reproducir embebido al hacer clic (si no, el enlace abre YouTube)
+  document.querySelectorAll('.frame.yt').forEach(box => {
+    if (box.dataset.embed === 'no') return; // sin inserción: el enlace abre YouTube
+    box.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = box.dataset.id;
+      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1" title="${box.getAttribute('aria-label')||'Video'}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+    });
+  });
+
+  // Lightbox de galería (ampliar fotos con navegación)
+  (function(){
+    const figs = Array.from(document.querySelectorAll('.gal .g'));
+    const lb = document.getElementById('lb');
+    if (!figs.length || !lb) return;
+    const lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+    const items = figs.map(f => ({
+      src: f.querySelector('img').getAttribute('src'),
+      cap: (f.querySelector('figcaption') ? f.querySelector('figcaption').textContent : '')
+    }));
+    let i = 0;
+    const show = n => { i = (n + items.length) % items.length; lbImg.src = items[i].src; lbImg.alt = items[i].cap; lbCap.textContent = items[i].cap; };
+    const open = n => { show(n); lb.classList.add('open'); document.body.style.overflow = 'hidden'; };
+    const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; lbImg.src = ''; };
+    figs.forEach((f, n) => { f.addEventListener('click', () => open(n)); });
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
+    document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); show(i + 1); });
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') show(i - 1);
+      else if (e.key === 'ArrowRight') show(i + 1);
+    });
+  })();
+
+  // Formulario -> WhatsApp
+  document.getElementById('booking').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = e.target;
+    const div = "━━━━━━━━━━━━━";
+    let t = "¡Hola Kreyss! 🎤 Quiero contratarte para mi evento.\n";
+    t += div + "\n";
+    t += `👤 *Nombre:* ${f.nombre.value.trim()}\n`;
+    t += `📞 *Teléfono:* ${f.telefono.value.trim()}\n`;
+    t += `🎉 *Evento:* ${f.tipo.value}\n`;
+    if (f.fecha.value) t += `📅 *Fecha:* ${f.fecha.value}\n`;
+    if (f.mensaje.value.trim()) t += `📝 *Detalles:* ${f.mensaje.value.trim()}\n`;
+    t += div + "\n";
+    t += "Quedo atento a tu disponibilidad y presupuesto. ¡Gracias! ✨";
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`, '_blank');
+  });
+
+  // Modal legal (Términos / Privacidad / Cookies)
+  (function(){
+    const modal = document.getElementById('legalModal');
+    if (!modal) return;
+    const titleEl = document.getElementById('legalTitle');
+    const bodyEl  = document.getElementById('legalBody');
+    const closeBtn = document.getElementById('legalClose');
+    const openDoc = (key) => {
+      const src = document.getElementById('doc-' + key);
+      if (!src) return;
+      titleEl.textContent = src.getAttribute('data-title');
+      bodyEl.innerHTML = src.innerHTML;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    };
+    const closeModal = () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    };
+    document.querySelectorAll('[data-legal]').forEach(a => {
+      a.addEventListener('click', (e) => { e.preventDefault(); openDoc(a.getAttribute('data-legal')); });
+    });
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  })();
+
+  // Animaciones (GSAP) — con fallback seguro si no carga o hay movimiento reducido
+  (function initAnim(){
+    const root = document.documentElement;
+    const anim = root.classList.contains('anim');
+    if (!anim || !window.gsap) { root.classList.remove('anim'); return; }
+    const gsap = window.gsap;
+    if (window.ScrollTrigger) gsap.registerPlugin(window.ScrollTrigger);
+
+    // Entrada del hero (stagger simple y fiable)
+    const heroEls = gsap.utils.toArray('.hero-eyebrow, .hero-name .ln, .hero-tagline, .hero-sub, .hero-cta, .hero-stats, .hero-scroll');
+    gsap.set('.hero-media img', {scale:1.1});
+    gsap.to('.hero-media img', {scale:1, duration:1.8, ease:'power2.out'});
+    gsap.set(heroEls, {opacity:0, y:26});
+    gsap.to(heroEls, {opacity:1, y:0, duration:.9, stagger:.12, delay:.15, ease:'power3.out',
+      onComplete(){ gsap.set(heroEls, {clearProps:'transform'}); }});
+
+    if (window.ScrollTrigger) {
+      // Revelados al hacer scroll
+      gsap.utils.toArray('[data-reveal]').forEach(el => {
+        gsap.to(el, {opacity:1, y:0, duration:.9, ease:'power3.out',
+          scrollTrigger:{trigger:el, start:'top 86%'}});
+      });
+      // Parallax de imágenes
+      gsap.utils.toArray('.hero-media img, .banner-media img').forEach(img => {
+        gsap.to(img, {yPercent:12, ease:'none',
+          scrollTrigger:{trigger:img.closest('section'), start:'top bottom', end:'bottom top', scrub:true}});
+      });
+    } else {
+      gsap.to('[data-reveal]', {opacity:1, y:0, duration:.6});
+    }
+    // Recalcula posiciones de scroll cuando terminen de cargar imágenes/fuentes
+    addEventListener('load', () => window.ScrollTrigger && window.ScrollTrigger.refresh());
+  })();
+</script>
+</body>
+</html>
