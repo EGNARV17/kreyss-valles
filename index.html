@@ -246,7 +246,8 @@
   .yt-handle{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;padding:.6rem 1.25rem;border:1px solid var(--line);border-radius:999px;
     font-size:.92rem;font-weight:500;color:var(--white);background:var(--surface);transition:border-color .25s,color .25s}
   .yt-handle svg{width:19px;height:19px;fill:#ff3b3b;flex-shrink:0}
-  .yt-handle .vv{color:var(--muted);font-weight:400}
+  .yt-handle{flex-wrap:wrap;justify-content:center;row-gap:.15rem}
+  .yt-handle .vv{color:var(--muted);font-weight:400;white-space:nowrap}
   .yt-handle:hover{border-color:var(--gold);color:var(--gold)}
   .music-foot{text-align:center;margin-top:clamp(36px,5vw,54px)}
   .stream{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.4rem}
@@ -1023,7 +1024,7 @@
   const YOSOY = [
     { id:"CXqfF1-voWE", titulo:"Presentación en Yo Soy",  tag:"Yo Soy · TV", embed:true },
     { id:"iWiRQJZHhiQ", titulo:"Imitador en Yo Soy",      tag:"Yo Soy · TV", embed:true },
-    { id:"ckyTwqMmKmM", titulo:"Nunca Te Olvidaré",       tag:"Yo Soy · Comparación de voz", embed:false },
+    { id:"ckyTwqMmKmM", titulo:"Nunca Te Olvidaré",       tag:"Yo Soy · Comparación de voz", embed:true },
     { id:"cRQW3QelM1s", titulo:"Solo Pienso en Ti",       tag:"Yo Soy · TV", embed:true }
   ];
   const VIDEOS = [
